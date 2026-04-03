@@ -1,0 +1,4 @@
+src/components/VisualTreeViewer.tsx(1,1): error TS6133: 'useState' is declared but its value is never read.
+src/components/VisualTreeViewer.tsx(23,24): error TS2304: Cannot find name 'uuidv4'.
+src/components/VisualTreeViewer.tsx(28,24): error TS2304: Cannot find name 'uuidv4'.
+src/components/VisualTreeViewer.tsx(30,24): error TS2304: Cannot find name 'uuidv4'.
